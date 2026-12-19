@@ -2,7 +2,7 @@
 
 Adithya Jayachandran
 
-Portfolio of the completed beginner quests and the first intermediate quest.
+Portfolio of the completed beginner quests and the first two intermediate quests.
 
 ## Beginner track
 
@@ -17,5 +17,6 @@ Portfolio of the completed beginner quests and the first intermediate quest.
 | Quest | Work |
 | --- | --- |
 | 1. Build your own MCP server | [Electronics inventory MCP server and setup](Intermediate/Quest-1-Custom-MCP/README.md) |
+| 2. Content automation bot | [n8n workflow, setup and Discord demonstration](Intermediate/Quest-2-Content-Automation/README.md) |
 
 All business data is fictional. No API keys or personal configuration files are included.
