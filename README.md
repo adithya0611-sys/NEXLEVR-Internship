@@ -2,7 +2,7 @@
 
 Adithya Jayachandran
 
-Portfolio of all six completed beginner and intermediate quests.
+Portfolio of completed beginner, intermediate and advanced quests.
 
 ## Beginner track
 
@@ -21,3 +21,9 @@ Portfolio of all six completed beginner and intermediate quests.
 | 3. Connect an AI to business data | [FastAPI and local AI customer assistant](Intermediate/Quest-3-Business-API/README.md) |
 
 All business data is fictional. No API keys or personal configuration files are included.
+
+## Advanced track
+
+| Quest | Work |
+| --- | --- |
+| 1. Reliable MCP server | [Source code and setup](Advanced/Quest-1-Reliable-MCP/README.md) · [Code review](Advanced/Quest-1-Reliable-MCP/CODE_REVIEW.md) |
