@@ -1,1 +1,21 @@
-# NEXLEVR-Internship
+# NEXLEVR AI Integration Internship
+
+Adithya Jayachandran
+
+Portfolio of the completed beginner quests and the first intermediate quest.
+
+## Beginner track
+
+| Quest | Work |
+| --- | --- |
+| 1. Call a public API | [Postman collection and project overview](Beginner/Quest-1-Public-API/README.md) |
+| 2. Use an MCP server | [Demonstration and permissions](Beginner/Quest-2-MCP-Integration/README.md) |
+| 3. API keys guide | [API keys: how to store them safely (Word)](Beginner/Quest-3-API-Keys/API_Keys_How_to_Store_Them_Safely.docx) |
+
+## Intermediate track
+
+| Quest | Work |
+| --- | --- |
+| 1. Build your own MCP server | [Electronics inventory MCP server and setup](Intermediate/Quest-1-Custom-MCP/README.md) |
+
+All business data is fictional. No API keys or personal configuration files are included.
