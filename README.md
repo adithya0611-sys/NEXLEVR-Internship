@@ -2,7 +2,7 @@
 
 Adithya Jayachandran
 
-Portfolio of completed beginner, intermediate and advanced quests.
+Portfolio of all eight beginner, intermediate and advanced quests.
 
 ## Beginner track
 
@@ -27,3 +27,4 @@ All business data is fictional. No API keys or personal configuration files are 
 | Quest | Work |
 | --- | --- |
 | 1. Reliable MCP server | [Source code and setup](Advanced/Quest-1-Reliable-MCP/README.md) · [Code review](Advanced/Quest-1-Reliable-MCP/CODE_REVIEW.md) |
+| 2. AI integration architecture | [Architecture plan and diagram (PDF)](Advanced/Quest-2-AI-Integration-Architecture/AI_Integration_Architecture.pdf) |
